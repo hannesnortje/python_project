@@ -1,0 +1,9 @@
+{
+  "sprint_rewards": [],
+  "policy_weights": {
+    "test_focus": 1.0,
+    "feature_focus": 1.0,
+    "refactor_focus": 1.0,
+    "documentation_focus": 1.0
+  }
+}
